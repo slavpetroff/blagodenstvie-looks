@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Благоденствие · Кооперация за храна с произход</title>
 <meta name="description" content="Кооператив от 200+ члена в 5 сектора. Поръчай български храни от стопани, които познаваш по име. Доставка до 48 часа.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Noto+Serif+Display:wght@600;800;900&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="preload" href="fonts/noto-serif-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -41,70 +40,77 @@
   <main id="main">
     <section class="hero frame" aria-labelledby="hero-title">
       <h1 id="hero-title"><span>Истинска храна</span><span>в твоята<i></i>кухня</span></h1>
-      <div class="hero-art">
-        <div class="hero-disc">
-          <img class="hero-fig" src="img/hero.webp" alt="Жена с щайга пресни зеленчуци от кооперативните ферми" width="1024" height="1024">
+      <div class="hero-row">
+        <ul class="hero-stats" aria-label="Кооперативът в числа">
+          <li><strong>200+</strong><span>обединени членове</span></li>
+          <li><strong>10+</strong><span>малки ферми</span></li>
+          <li><strong>5</strong><span>сектора, един кооператив</span></li>
+          <li><strong>48 ч</strong><span>от фермата до вратата</span></li>
+        </ul>
+        <div class="hero-art">
+          <div class="hero-disc">
+            <img class="hero-fig" src="img/hero.webp" alt="Жена с щайга пресни зеленчуци от кооперативните ферми" width="1024" height="1024">
+          </div>
+          <img class="hero-fig hero-fig--top" src="img/hero.webp" alt="" aria-hidden="true" width="1024" height="1024">
+          <a class="btn hero-cta" href="catalog.html">Поръчай храна
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg>
+          </a>
         </div>
-        <img class="hero-fig hero-fig--top" src="img/hero.webp" alt="" aria-hidden="true" width="1024" height="1024">
-        <a class="btn hero-cta" href="catalog.html">Поръчай храна
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg>
-        </a>
-      </div>
-      <div class="hero-note">
-        <img src="img/clover.svg" alt="" width="32" height="34">
-        <p>От малките български ферми до твоята маса. Кооператив с 200+ членове, доставка до 48 часа.</p>
+        <div class="hero-note">
+          <img src="img/clover.svg" alt="" width="32" height="34">
+          <p>Благоденствие е кооператив, не магазин. Свързваме малките български стопани директно с кухните на хора, които ценят храна с произход.</p>
+        </div>
       </div>
       <a class="more hero-more" href="#farmers">Разгледай още</a>
     </section>
 
     <section class="why" id="farmers" aria-labelledby="why-title">
+      <img class="deco cloud cloud--1" src="img/cloud-a.svg" alt="" width="160" height="76">
+      <img class="deco cloud cloud--2" src="img/cloud-b.svg" alt="" width="140" height="40">
+      <img class="deco cloud cloud--3" src="img/cloud-c.svg" alt="" width="250" height="72">
       <div class="why-head">
-        <p class="eyebrow">Защо хората ни вярват</p>
-        <h2 class="h2" id="why-title">Храна с име<img src="img/flower-pink.svg" alt="" width="70" height="70"><br>и с произход!</h2>
+        <div>
+          <p class="eyebrow">Защо хората ни вярват</p>
+          <h2 class="h2" id="why-title">Храна с име<img src="img/flower-pink.svg" alt="" width="70" height="70"><br>и с произход!</h2>
+        </div>
+        <p class="why-lede">Идваме на място и оглеждаме всичко: земята, стадото, реколтата. Договаряме честна цена на ръка. Всеки продукт идва с име на ферма и точка на картата. Никога анонимно.</p>
       </div>
 
-      <img class="deco cloud cloud--1" style="left:122.9rem;top:26.1rem;width:15.6rem" src="img/cloud-a.svg" alt="" width="160" height="76">
-      <img class="deco cloud cloud--2" style="left:88.3rem;top:41.5rem;width:13.9rem" src="img/cloud-b.svg" alt="" width="140" height="40">
-      <img class="deco cloud cloud--3" style="left:2.5rem;top:43.2rem;width:15.6rem" src="img/cloud-a.svg" alt="" width="160" height="76">
-      <img class="deco cloud cloud--4" style="left:42.3rem;top:50.1rem;width:24.4rem" src="img/cloud-c.svg" alt="" width="250" height="72">
+      <article class="feat feat--1">
+        <div class="feat-text">
+          <h3 class="h3">100% БИО или преходно</h3>
+          <p>Лична инспекция на всяка ферма. Работим само с малки български стопанства, които познаваме по име.</p>
+        </div>
+        <img class="feat-img feat-img--wide" src="img/feat-fresh.webp" alt="Стопанка засажда млади растения в дървена леха" width="1536" height="1024" loading="lazy">
+        <img class="deco sprout sprout--a" src="img/flower-pink.svg" alt="" width="70" height="70" loading="lazy">
+      </article>
 
-      <p class="why-lede">Идваме на място и оглеждаме всичко: земята, стадото, реколтата. Всеки продукт идва с име на ферма и точка на картата. Никога анонимно.</p>
+      <article class="feat feat--2 feat--flip">
+        <div class="feat-text">
+          <h3 class="h3">Доставка<br>до 48 часа</h3>
+          <p>Поръчваш до четвъртък, а кошницата е пред вратата ти до 48 часа. Свежо, право от полето.</p>
+        </div>
+        <img class="feat-img feat-img--wide" src="img/feat-delivery.webp" alt="Камионче с ремарке, пълно с прясна реколта" width="1536" height="1024" loading="lazy">
+        <img class="deco sprout sprout--b" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
+      </article>
 
-      <div class="feat-text f1">
-        <h3 class="h3">100% БИО или преходно</h3>
-        <p>Лична инспекция на всяка ферма. Работим само с малки български стопанства, които познаваме по име.</p>
-      </div>
-      <img class="feat-img feat-img--wide f1-img" src="img/feat-fresh.webp" alt="Стопанка засажда млади растения в дървена леха" width="1536" height="1024" loading="lazy">
+      <article class="feat feat--3">
+        <div class="feat-text">
+          <h3 class="h3">Без излишъци</h3>
+          <p>Фермерите приготвят точно поръчаното. Нищо не се хвърля, а стопаните знаят колко да засеят и за кого.</p>
+        </div>
+        <img class="feat-img feat-img--tall" src="img/feat-grown.webp" alt="Жена с плитка храни кокошките със зърно от купа" width="1024" height="1536" loading="lazy">
+        <img class="deco sprout sprout--c" src="img/sprout-yellow.svg" alt="" width="60" height="60" loading="lazy">
+      </article>
 
-      <img class="deco" style="left:28rem;top:113rem;width:6.3rem" src="img/flower-pink.svg" alt="" width="70" height="70" loading="lazy">
-      <img class="deco" style="left:15.2rem;top:130.5rem;width:5.6rem" src="img/sprout-yellow.svg" alt="" width="60" height="60" loading="lazy">
-
-      <img class="feat-img feat-img--wide f2-img" src="img/feat-delivery.webp" alt="Камионче с ремарке, пълно с прясна реколта" width="1536" height="1024" loading="lazy">
-      <div class="feat-text f2">
-        <h3 class="h3">Доставка<br>до 48 часа</h3>
-        <p>Поръчваш до четвъртък, а кошницата е пред вратата ти до 48 часа. Свежо, право от полето.</p>
-      </div>
-
-      <img class="deco" style="left:14.6rem;top:191.5rem;width:5rem" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
-      <img class="deco" style="left:27.8rem;top:201.3rem;width:5.6rem" src="img/sprout-yellow.svg" alt="" width="60" height="60" loading="lazy">
-      <img class="deco" style="left:73.4rem;top:198.4rem;width:4.4rem" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
-
-      <div class="feat-text f3">
-        <h3 class="h3">Без излишъци</h3>
-        <p>Фермерите приготвят точно поръчаното. Нищо не се хвърля, а стопаните знаят колко да засеят и за кого.</p>
-      </div>
-      <img class="feat-img feat-img--tall f3-img" src="img/feat-grown.webp" alt="Жена с плитка храни кокошките със зърно от купа" width="1024" height="1536" loading="lazy">
-
-      <img class="deco" style="left:72.6rem;top:245.9rem;width:5.6rem" src="img/sprout-yellow.svg" alt="" width="60" height="60" loading="lazy">
-
-      <img class="feat-img feat-img--wide f4-img" src="img/feat-price.webp" alt="Жълт велосипед с кошница и петел на седалката" width="1536" height="1024" loading="lazy">
-      <div class="feat-text f4">
-        <h3 class="h3">Прозрачни цени,<br>без посредници</h3>
-        <p>Плащаш за храната, не за маркетинг и петима в средата. Цената е договорена на ръка със стопанина.</p>
-      </div>
-
-      <img class="deco" style="left:130.3rem;top:282.7rem;width:5rem" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
-      <img class="deco" style="left:14.5rem;top:287.8rem;width:4.4rem" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
+      <article class="feat feat--4 feat--flip">
+        <div class="feat-text">
+          <h3 class="h3">Прозрачни цени,<br>без посредници</h3>
+          <p>Плащаш за храната, не за маркетинг и петима в средата. Цената е договорена на ръка със стопанина.</p>
+        </div>
+        <img class="feat-img feat-img--wide" src="img/feat-price.webp" alt="Жълт велосипед с кошница и петел на седалката" width="1536" height="1024" loading="lazy">
+        <img class="deco sprout sprout--d" src="img/sprout-twig.svg" alt="" width="56" height="62" loading="lazy">
+      </article>
     </section>
   </main>
 </div>
@@ -134,8 +140,10 @@
 
 <div class="page">
   <section class="voices" id="voices" aria-labelledby="voices-title">
-    <h2 class="h2 voices-head" id="voices-title">Гласове<img class="fence" src="img/fence.svg" alt="" width="190" height="74"><br>от нашата<br>кооперация<img class="bloom" src="img/flower-pink.svg" alt="" width="70" height="70"></h2>
-    <img class="voices-house" src="img/house.webp" alt="Жълта селска къща със син покрив и сандъчета с цветя" width="1024" height="1024" loading="lazy">
+    <div class="voices-left">
+      <h2 class="h2 voices-head" id="voices-title">Гласове<img class="fence" src="img/fence.svg" alt="" width="190" height="74"><br>от нашата<br>кооперация<img class="bloom" src="img/flower-pink.svg" alt="" width="70" height="70"></h2>
+      <img class="voices-house" src="img/house.webp" alt="Жълта селска къща със син покрив и сандъчета с цветя" width="1024" height="1024" loading="lazy">
+    </div>
     <div class="voices-list">
       <blockquote class="voice" style="margin:0">
         <img src="../shared/photos/gen/face-member-1.webp" alt="Мария от София" width="1024" height="1024" loading="lazy">
