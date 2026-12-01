@@ -459,7 +459,8 @@ button { cursor: pointer; }
 .promo { grid-column: span 2; position: relative; isolation: isolate; overflow: hidden; border-radius: 4px; min-height: 300px; padding: 30px 28px; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; color: #fff; background: var(--ink); }
 .promo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; z-index: -2; transition: transform .4s; }
 .promo:hover img { transform: scale(1.04); }
-.promo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(25, 29, 40, 0) 30%, rgba(25, 29, 40, .88) 100%); }
+.promo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(25, 29, 40, .15) 15%, rgba(25, 29, 40, .92) 70%); }
+.promo .eyebrow { color: #ffc56b; text-shadow: 0 1px 6px rgba(0, 0, 0, .6); }
 .promo b { margin-top: 8px; font: 600 26px/1.25 var(--display); font-feature-settings: "locl" 0; max-width: 380px; }
 .tag-line { font: 600 16px/1.3 var(--sans); margin-bottom: 24px; color: #fff; }
 .banner-light .tag-line { color: var(--ink); }
@@ -536,6 +537,9 @@ button { cursor: pointer; }
   .baskets { grid-template-columns: 1fr; }
 }
 @media (max-width: 899px) {
+  .login span, .login b { display: none; }
+  .login { flex: none; }
+  .search { min-width: 0; }
   .sec { padding-top: 80px; }
   .search select { display: none; }
   .hero-card { min-height: 0; padding: 40px 28px 32px; flex-direction: column; align-items: flex-start; }
@@ -595,6 +599,8 @@ button { cursor: pointer; }
   .banner-mint > img { width: 72%; max-width: none; }
   .banner.cut > img, .baskets .banner.cut > img { top: auto; bottom: -6%; right: -7%; height: 62%; transform: none; }
   .banner.cut h3 { max-width: 62%; }
+  .baskets .banner.cut .tag-line { max-width: 54%; }
+  .baskets .banner.cut > img { height: 54%; right: -5%; }
   .d-photo, .d-cut { display: none; }
   .join-box > .join-cut { display: none; }
   .promo { grid-column: span 2; min-height: 240px; }

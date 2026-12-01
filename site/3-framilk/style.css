@@ -651,6 +651,7 @@ h2 { font-size: clamp(1.8rem, 6vw, 2.875rem); line-height: 1.3; }
   .pcard__cap h3 { font-size: 1.2rem; }
   .pcard__cap .round-arrow { display: none; }
   .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 899px) { .grid-4 { grid-template-columns: repeat(2, 1fr); max-width: 560px; margin-inline: auto; } }
   .team__grid { grid-template-columns: repeat(3, 1fr); }
   .strip ol { grid-template-columns: repeat(3, 1fr); }
   .strip li { flex-direction: column; }
