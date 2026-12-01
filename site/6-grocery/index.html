@@ -46,6 +46,7 @@
   <symbol id="i-milk" viewBox="0 0 24 24"><path d="M9 2h6v4l2.5 4v10.5a1.5 1.5 0 0 1-1.5 1.5H8a1.5 1.5 0 0 1-1.5-1.5V10L9 6V2z"/><path d="M6.5 13c2-1.5 3.5 1.5 5.5 0s3.5 1.5 5.5 0M9 6h6"/></symbol>
   <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 6.5 6 6.5 10.5a6.5 6.5 0 0 1-13 0C5.5 9 8.5 3 12 3z"/><path d="M9 14a3 3 0 0 0 2.5 3"/></symbol>
   <symbol id="i-mushroom" viewBox="0 0 24 24"><path d="M3 12a9 8 0 0 1 18 0c0 1-1 1.5-2 1.5H5c-1 0-2-.5-2-1.5z"/><path d="M9.5 13.5L9 20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1l-.5-6.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
 </svg>
 
@@ -62,9 +63,10 @@
         <option>Зеленчуци</option><option>Плодове</option><option>Хляб и брашно</option>
         <option>Мед и сладка</option><option>Яйца</option><option>Билки и гъби</option>
       </select>
-      <input type="search" placeholder="Търси продукт или ферма" aria-label="Търси продукт или ферма">
+      <input type="search" placeholder="Търси продукт" aria-label="Търси продукт или ферма">
       <button type="submit"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>Търси</span></button>
     </form>
+    <a class="login" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Вход</span></a>
     <a class="phone" href="tel:+359880000000" aria-label="Обади ни се">
       <span class="phone-ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
       <span><small>Обади ни се</small><b>+359 88 000 0000</b></span>
@@ -81,7 +83,6 @@
       <a href="index.html#cooperative">Кооперацията</a>
       <a href="index.html#how">Как работи</a>
       <a href="#contact">Контакти</a>
-      <a href="#contact">Вход</a>
     </nav>
     <a class="cart" href="catalog.html" aria-label="Кошница"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span data-cart-count>0</span></a>
     <a class="btn btn-dark" href="index.html#join">Стани кооператор</a>
@@ -121,12 +122,12 @@
         <p>Сезонни продукти от 10+ доставчици. Виждаш от коя ферма идва всяко нещо.</p>
       </div>
       <div class="cats">
-      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#6dbb4a;--b:#e9f7e1"><svg class="ico" aria-hidden="true"><use href="#i-carrot"/></svg></span><b>Зеленчуци</b><small>5 продукта</small></a>
-      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f0747c;--b:#fde8e9"><svg class="ico" aria-hidden="true"><use href="#i-bread"/></svg></span><b>Хляб и брашно</b><small>2 продукта</small></a>
-      <a class="cat on" href="catalog.html"><span class="cat-ic"><svg class="ico" aria-hidden="true"><use href="#i-cheese"/></svg></span><b>Мляко и сирене</b><small>4 продукта</small></a>
-      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f0c64a;--b:#fff8dc"><svg class="ico" aria-hidden="true"><use href="#i-meat"/></svg></span><b>Месо</b><small>2 продукта</small></a>
-      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f178c6;--b:#fde6f5"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg></span><b>Плодове</b><small>сезонно</small></a>
-      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#7f9cf5;--b:#e6ecff"><svg class="ico" aria-hidden="true"><use href="#i-jar"/></svg></span><b>Мед и сладка</b><small>2 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--b:#e9f7e1"><img src="../shared/photos/gen/p-domati.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Зеленчуци</b><small>4 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--b:#fdeedd"><img src="../shared/photos/gen/p-hlyab.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Хляб и брашно</b><small>2 продукта</small></a>
+      <a class="cat on" href="catalog.html"><span class="cat-ic"><img src="../shared/photos/gen/p-sirene.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Мляко и сирене</b><small>4 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--b:#fde8e9"><img src="../shared/photos/gen/p-teleshko.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Месо</b><small>2 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--b:#fff5d6"><img src="../shared/photos/gen/p-yaytsa.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Яйца</b><small>1 продукт</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--b:#e6ecff"><img src="../shared/photos/gen/p-med.webp" alt="" width="1024" height="1024" loading="lazy"></span><b>Мед и сладка</b><small>2 продукта</small></a>
       </div>
 
       <div class="banners a">
@@ -154,16 +155,15 @@
         <span class="eyebrow">Категории</span>
         <h2 id="feat-h">Тази седмица</h2>
         <ul>
-          <li><a href="catalog.html" class="on">Зеленчуци</a></li>
-          <li><a href="catalog.html">Плодове</a></li>
-          <li><a href="catalog.html">Мляко и кисело мляко</a></li>
-          <li><a href="catalog.html">Сирене и кашкавал</a></li>
-          <li><a href="catalog.html">Месо</a></li>
-          <li><a href="catalog.html">Яйца</a></li>
-          <li><a href="catalog.html">Хляб и брашно</a></li>
-          <li><a href="catalog.html">Мед и сладка</a></li>
-          <li><a href="catalog.html">Билки и гъби</a></li>
-          <li><a href="catalog.html">Седмични кошници</a></li>
+          <li><a href="catalog.html" class="on"><svg class="ico" aria-hidden="true"><use href="#i-carrot"/></svg><span>Зеленчуци</span><small>4</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg><span>Плодове</span><small>сезонно</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-milk"/></svg><span>Мляко и кисело мляко</span><small>2</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-cheese"/></svg><span>Сирене и кашкавал</span><small>2</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-meat"/></svg><span>Месо</span><small>2</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-egg"/></svg><span>Яйца</span><small>1</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-bread"/></svg><span>Хляб и брашно</span><small>2</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-jar"/></svg><span>Мед и сладка</span><small>2</small></a></li>
+          <li><a href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-mushroom"/></svg><span>Билки и гъби</span><small>1</small></a></li>
         </ul>
         <a class="btn btn-green" href="catalog.html">Целият каталог <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </aside>
@@ -334,7 +334,7 @@
         <span class="ribbon">Тази седмица</span>
         <span class="eyebrow red">Месо, луканка, яйца и сирене</span>
         <h3>Месна кошница</h3>
-        <p class="hot"><i>ТОП</i> Малка 29,90 € · Голяма 49,90 €</p>
+        <p class="hot"><i aria-hidden="true">★</i> Малка 29,90 € · Голяма 49,90 €</p>
         <a class="btn btn-orange btn-sm" href="catalog.html#baskets">Поръчай <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="banner banner-light cut">
@@ -574,10 +574,10 @@
         <div class="map">
           <svg viewBox="0 0 780 440" aria-hidden="true"><defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.6" fill="#fbd0a8"/></pattern></defs><path fill="url(#dots)" d="M40 40l40 30 40 28 80 14 100-10 100-16 80-26 80-16 80-4 80-10 50 40-35 60 10 60-25 60-20 22 35 28 10 46-65-10-60 14-50-30-50 26-50 54-70 10-70-14-60 24-70-10-60 6-45-16-15-60-30-40 10-50-30-50 40-40-25-50-20-36z"/></svg>
           <button class="pin on" type="button" data-q="0" style="left:19%;top:57%" aria-label="Мария, София"><img src="../shared/photos/gen/face-member-1.webp" alt="" width="1024" height="1024" loading="lazy"><small>София</small></button>
-          <button class="pin" type="button" data-q="1" style="left:46%;top:70%" aria-label="Георги, Пловдив"><img src="../shared/photos/gen/face-member-2.webp" alt="" width="1024" height="1024" loading="lazy"><small>Пловдив</small></button>
+          <button class="pin" type="button" data-q="1" style="left:48%;top:66%" aria-label="Георги, Пловдив"><img src="../shared/photos/gen/face-member-2.webp" alt="" width="1024" height="1024" loading="lazy"><small>Пловдив</small></button>
           <button class="pin" type="button" data-q="2" style="left:90%;top:34%" aria-label="Елена, Варна"><img src="../shared/photos/gen/face-member-3.webp" alt="" width="1024" height="1024" loading="lazy"><small>Варна</small></button>
           <span class="pin sm" style="left:55%;top:36%" aria-hidden="true"><img src="../shared/photos/gen/face-farmer-3.webp" alt="" width="1024" height="1024" loading="lazy"><small>В. Търново</small></span>
-          <span class="pin sm" style="left:42%;top:89%" aria-hidden="true"><img src="../shared/photos/gen/face-farmer-1.webp" alt="" width="1024" height="1024" loading="lazy"><small>Смолян</small></span>
+          <span class="pin sm" style="left:37%;top:90%" aria-hidden="true"><img src="../shared/photos/gen/face-farmer-1.webp" alt="" width="1024" height="1024" loading="lazy"><small>Смолян</small></span>
           <span class="pin sm" style="left:87%;top:70%" aria-hidden="true"><img src="../shared/photos/gen/face-farmer-4.webp" alt="" width="1024" height="1024" loading="lazy"><small>М. Търново</small></span>
         </div>
         <div>
@@ -609,7 +609,7 @@
         <img class="join-cut" src="../shared/photos/gen/cut-basket.webp" alt="" width="1024" height="1024" loading="lazy">
         <span class="eyebrow">Стани част</span>
         <h2 id="join-h">Влез в кооперацията. Един човек, един глас.</h2>
-        <small>Дялова вноска 511 € · встъпителна вноска 153 € · годишен членски внос 61 €. Купувачите поръчват безплатно.</small>
+        <small>Дялова вноска 511 € · встъпителна вноска 153 € · годишен членски внос 61&nbsp;€. Купувачите поръчват безплатно.</small>
         <a class="btn btn-green btn-lg" href="#contact">Стани кооператор <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </div>

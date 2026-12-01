@@ -46,6 +46,7 @@
   <symbol id="i-milk" viewBox="0 0 24 24"><path d="M9 2h6v4l2.5 4v10.5a1.5 1.5 0 0 1-1.5 1.5H8a1.5 1.5 0 0 1-1.5-1.5V10L9 6V2z"/><path d="M6.5 13c2-1.5 3.5 1.5 5.5 0s3.5 1.5 5.5 0M9 6h6"/></symbol>
   <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 6.5 6 6.5 10.5a6.5 6.5 0 0 1-13 0C5.5 9 8.5 3 12 3z"/><path d="M9 14a3 3 0 0 0 2.5 3"/></symbol>
   <symbol id="i-mushroom" viewBox="0 0 24 24"><path d="M3 12a9 8 0 0 1 18 0c0 1-1 1.5-2 1.5H5c-1 0-2-.5-2-1.5z"/><path d="M9.5 13.5L9 20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1l-.5-6.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
 </svg>
 
@@ -62,9 +63,10 @@
         <option>Зеленчуци</option><option>Плодове</option><option>Хляб и брашно</option>
         <option>Мед и сладка</option><option>Яйца</option><option>Билки и гъби</option>
       </select>
-      <input type="search" placeholder="Търси продукт или ферма" aria-label="Търси продукт или ферма">
+      <input type="search" placeholder="Търси продукт" aria-label="Търси продукт или ферма">
       <button type="submit"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>Търси</span></button>
     </form>
+    <a class="login" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Вход</span></a>
     <a class="phone" href="tel:+359880000000" aria-label="Обади ни се">
       <span class="phone-ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
       <span><small>Обади ни се</small><b>+359 88 000 0000</b></span>
@@ -81,7 +83,6 @@
       <a href="index.html#cooperative">Кооперацията</a>
       <a href="index.html#how">Как работи</a>
       <a href="#contact">Контакти</a>
-      <a href="#contact">Вход</a>
     </nav>
     <a class="cart" href="catalog.html" aria-label="Кошница"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span data-cart-count>0</span></a>
     <a class="btn btn-dark" href="index.html#join">Стани кооператор</a>
@@ -105,19 +106,18 @@
     <div class="wrap shop">
       <div class="shop-side">
         <aside class="cat-card">
-          <span class="eyebrow">Категории</span>
-          <h2>Всички продукти</h2>
+          <span class="eyebrow">Каталог</span>
+          <h2>Категории</h2>
           <ul>
-          <li><a href="#grid" class="on">Всички продукти</a></li>
-          <li><a href="#grid">Зеленчуци</a></li>
-          <li><a href="#grid">Плодове</a></li>
-          <li><a href="#grid">Мляко и кисело мляко</a></li>
-          <li><a href="#grid">Сирене и кашкавал</a></li>
-          <li><a href="#grid">Месо</a></li>
-          <li><a href="#grid">Яйца</a></li>
-          <li><a href="#grid">Хляб и брашно</a></li>
-          <li><a href="#grid">Мед и сладка</a></li>
-          <li><a href="#grid">Билки и гъби</a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-carrot"/></svg><span>Зеленчуци</span><small>4</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg><span>Плодове</span><small>сезонно</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-milk"/></svg><span>Мляко и кисело мляко</span><small>2</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-cheese"/></svg><span>Сирене и кашкавал</span><small>2</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-meat"/></svg><span>Месо</span><small>2</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-egg"/></svg><span>Яйца</span><small>1</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-bread"/></svg><span>Хляб и брашно</span><small>2</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-jar"/></svg><span>Мед и сладка</span><small>2</small></a></li>
+          <li><a href="#grid"><svg class="ico" aria-hidden="true"><use href="#i-mushroom"/></svg><span>Билки и гъби</span><small>1</small></a></li>
           </ul>
           <a class="btn btn-green" href="#baskets">Седмични кошници <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </aside>
