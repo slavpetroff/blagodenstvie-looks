@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Благоденствие — Кооперация за храна с произход</title>
+<meta name="description" content="Кооператив от 200+ члена в 5 сектора. Поръчай български храни от стопани, които познаваш по име. Доставка до 48 часа.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Lobster&family=Nunito:wght@400;600;800&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h14M3 12h18M3 18h10"/></symbol>
+  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 9h11l-3-3M17 15H6l3 3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M5 3L2 6M19 3l3 3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h5l4 4v3h-9z"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></symbol>
+  <symbol id="i-basket" viewBox="0 0 24 24"><path d="M3 10h18l-2 10H5L3 10z"/><path d="M8 10l4-6 4 6M9 14v3M12 14v3M15 14v3"/></symbol>
+  <symbol id="i-hands" viewBox="0 0 24 24"><path d="M2 9l4-2 5 2 3-2 4 1 4 2v6l-3 1-5 3-4-2-5-3-3-1z"/><path class="o" d="M11 9l-3 4 3 1 3-3 5 5"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M4 20C4 9 10 4 20 4c0 10-5 16-16 16z"/><path class="o" d="M4 20c3-6 7-9 11-11"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.5-4.5"/><path class="o" d="M8 10.5l2 2 3.5-4"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path class="o" d="M14.5 9.5c-.5-1-1.5-1.5-2.700-1.5-1.5 0-2.6.8-2.6 2s1 1.700 2.800 2c1.800.3 2.800.9 2.800 2.100s-1.2 2-2.800 2c-1.400 0-2.400-.6-2.900-1.6M12 6.5v11"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M3 12h6M15 12h6"/><circle class="o" cx="12" cy="12" r="3"/><path d="M5 8l-2 4 2 4M19 8l2 4-2 4"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.900-6 6.5-6s6.5 2.400 6.5 6"/><path class="o" d="M16 4.800a3.5 3.5 0 0 1 0 6.400M18 14.5c2 .8 3.5 2.700 3.5 5.5"/></symbol>
+  <symbol id="i-barn" viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11z"/><path class="o" d="M9 21v-7h6v7M9 14l6 7M15 14l-6 7"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path class="o" d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></symbol>
+  <symbol id="i-carrot" viewBox="0 0 24 24"><path d="M14 10c2 2 1.5 4.5-.5 6.5L6 21l-3 0 0-3 4.5-7.5c2-2 4.5-2.5 6.5-.5z"/><path d="M15 9l1-5M15 9l5-1M15 9l4-4M8 13l2 2M11 11l2 2"/></symbol>
+  <symbol id="i-bread" viewBox="0 0 24 24"><path d="M4 11a3.5 3.5 0 0 1 1-6.900C6 3 8 2.5 12 2.5s6 .5 7 1.6A3.5 3.5 0 0 1 20 11v8.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V11z"/><path d="M9 9v3M12 8v4M15 9v3"/></symbol>
+  <symbol id="i-cheese" viewBox="0 0 24 24"><path d="M2 12L15 4c3.5.5 6 3.5 7 8v7H2v-7z"/><path d="M2 12h20"/><circle cx="8" cy="15.5" r="1.5"/><circle cx="15" cy="16" r="1"/><circle cx="14" cy="8.5" r="1"/></symbol>
+  <symbol id="i-meat" viewBox="0 0 24 24"><path d="M13 3c4.5 0 8 3 8 7s-3 7-7.5 7c-2 0-2.5 1-4.5 1-3 0-4.5-2-4.5-4.5 0-5 3.5-10.5 8.5-10.5z"/><circle cx="14" cy="10" r="2.5"/><path d="M5.5 17.5L3 20"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7c-1.5-1.5-4-2-6-.5-2.5 2-2.5 6-.5 9.5 1.5 2.800 3.5 4.5 6.5 3 3 1.5 5-.2 6.5-3 2-3.5 2-7.5-.5-9.5-2-1.5-4.5-1-6 .5z"/><path d="M12 7c0-2 1-3.5 3-4.5"/></symbol>
+  <symbol id="i-jar" viewBox="0 0 24 24"><path d="M7 3h10v3H7zM6 9a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9z"/><path d="M9.5 13h5M9.5 16h3"/></symbol>
+  <symbol id="i-milk" viewBox="0 0 24 24"><path d="M9 2h6v4l2.5 4v10.5a1.5 1.5 0 0 1-1.5 1.5H8a1.5 1.5 0 0 1-1.5-1.5V10L9 6V2z"/><path d="M6.5 13c2-1.5 3.5 1.5 5.5 0s3.5 1.5 5.5 0M9 6h6"/></symbol>
+  <symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.5 0 6.5 6 6.5 10.5a6.5 6.5 0 0 1-13 0C5.5 9 8.5 3 12 3z"/><path d="M9 14a3 3 0 0 0 2.5 3"/></symbol>
+  <symbol id="i-mushroom" viewBox="0 0 24 24"><path d="M3 12a9 8 0 0 1 18 0c0 1-1 1.5-2 1.5H5c-1 0-2-.5-2-1.5z"/><path d="M9.5 13.5L9 20a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1l-.5-6.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap head-top">
+    <a class="logo" href="index.html" aria-label="Благоденствие, начало">
+      <img src="../shared/photos/logo.png" alt="" width="590" height="423">
+      <span>Благоденствие</span>
+    </a>
+    <form class="search" action="catalog.html" role="search">
+      <select aria-label="Категория">
+        <option>Всички категории</option>
+        <option>Месо</option><option>Мляко и кисело мляко</option><option>Сирене и кашкавал</option>
+        <option>Зеленчуци</option><option>Плодове</option><option>Хляб и брашно</option>
+        <option>Мед и сладка</option><option>Яйца</option><option>Билки и гъби</option>
+      </select>
+      <input type="search" placeholder="Търси продукт или ферма" aria-label="Търси продукт или ферма">
+      <button type="submit"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>Търси</span></button>
+    </form>
+    <a class="phone" href="tel:+359880000000" aria-label="Обади ни се">
+      <span class="phone-ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+      <span><small>Обади ни се</small><b>+359 88 000 0000</b></span>
+    </a>
+  </div>
+  <div class="wrap head-nav">
+    <a class="browse" href="catalog.html"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span>Всички категории</span><svg class="ico" aria-hidden="true"><use href="#i-chev-d"/></svg></a>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-label="Отвори меню"><svg class="ico" aria-hidden="true"><use href="#i-bars"/></svg></button>
+    <nav class="nav" data-menu aria-label="Основна навигация">
+      <a href="index.html" aria-current="page">Начало</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="catalog.html#baskets">Кошници</a>
+      <a href="index.html#farmers">Фермери</a>
+      <a href="index.html#cooperative">Кооперацията</a>
+      <a href="index.html#how">Как работи</a>
+      <a href="#contact">Контакти</a>
+      <a href="#contact">Вход</a>
+    </nav>
+    <a class="cart" href="catalog.html" aria-label="Кошница"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span data-cart-count>0</span></a>
+    <a class="btn btn-dark" href="index.html#join">Стани кооператор</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <svg class="hero-deco" viewBox="0 0 84 80" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><path d="M42 16c-18-8-38 6-38 30s18 34 38 30c20 4 38-6 38-30S60 8 42 16z"/><path d="M42 16c-10 6-14 20-14 32s4 24 14 28M42 16c10 6 14 20 14 32s-4 24-14 28M28 20c-9 8-12 18-12 28s3 20 10 26M56 20c9 8 12 18 12 28s-3 20-10 26M42 16v60"/><path d="M40 16c0-6 2-10 6-13l5 2c-3 3-5 7-5 11" fill="currentColor" fill-opacity=".85"/></svg>
+    <div class="wrap hero-grid">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow green">Български кооператив · 200+ членове</span>
+          <h1>Истинска храна, от истински кооператив, в твоята кухня.</h1>
+          <p>Благоденствие е кооператив, не магазин. Свързваме малките български стопани директно с кухните на хора, които ценят храна с произход.</p>
+          <a class="btn btn-green btn-lg" href="catalog.html">Поръчай храна <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="hero-art"><img src="img/hero-plate.webp" alt="Разрязани розови домати с босилек" width="1024" height="1024"></div>
+        <div class="hero-dots" aria-hidden="true">
+          <span style="background-image:url(img/p-honey.webp)"></span><span class="on" style="background-image:url(img/p-tomatoes.webp)"></span><span style="background-image:url(img/p-sirene.webp)"></span>
+        </div>
+      </div>
+      <aside class="side-banner">
+        <img src="img/banner-members.webp" alt="Чушки, домати и подправки върху тъмен плот" width="1024" height="1536">
+        <span class="ribbon">За членове</span>
+        <span class="eyebrow red">Цени за кооператори</span>
+        <h2>Храна от фермата с около 20% по-ниски цени</h2>
+        <a class="btn btn-orange btn-sm" href="#join">Стани кооператор <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="cats-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="cats-h">Разгледай всички категории</h2>
+        <p>Сезонни продукти от 10+ доставчици. Виждаш от коя ферма идва всяко нещо.</p>
+      </div>
+      <div class="cats">
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#6dbb4a;--b:#e9f7e1"><svg class="ico" aria-hidden="true"><use href="#i-carrot"/></svg></span><b>Зеленчуци</b><small>5 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f0747c;--b:#fde8e9"><svg class="ico" aria-hidden="true"><use href="#i-bread"/></svg></span><b>Хляб и брашно</b><small>2 продукта</small></a>
+      <a class="cat on" href="catalog.html"><span class="cat-ic"><svg class="ico" aria-hidden="true"><use href="#i-cheese"/></svg></span><b>Мляко и сирене</b><small>4 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f0c64a;--b:#fff8dc"><svg class="ico" aria-hidden="true"><use href="#i-meat"/></svg></span><b>Месо</b><small>2 продукта</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#f178c6;--b:#fde6f5"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg></span><b>Плодове</b><small>сезонно</small></a>
+      <a class="cat" href="catalog.html"><span class="cat-ic" style="--c:#7f9cf5;--b:#e6ecff"><svg class="ico" aria-hidden="true"><use href="#i-jar"/></svg></span><b>Мед и сладка</b><small>2 продукта</small></a>
+      </div>
+
+      <div class="banners a">
+        <article class="banner banner-mint">
+          <img src="img/banner-basket.webp" alt="Плетена кошница със сезонни зеленчуци" width="1024" height="1024" loading="lazy">
+          <span class="eyebrow green">От 14,90 € на седмица</span>
+          <h3>Зеленчукова кошница</h3>
+          <a class="btn btn-green btn-sm" href="catalog.html#baskets">Избери размер <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="banner banner-dark">
+          <img src="img/banner-table.webp" alt="Домати, чушки и буркан лютеница върху тъмна маса" width="1536" height="1024" loading="lazy">
+          <span class="eyebrow">Какво пристига от полетата</span>
+          <h3>Всеки продукт идва с име на ферма</h3>
+          <p>И с точка на картата. Никога анонимно, без петима в средата.</p>
+          <a class="btn btn-orange" href="catalog.html">Виж целия каталог <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="feat-h">
+    <div class="wrap featured" data-row data-tabs>
+      <aside class="cat-card">
+        <span class="eyebrow">Категории</span>
+        <h2 id="feat-h">Тази седмица</h2>
+        <ul>
+          <li><a href="catalog.html" class="on">Зеленчуци</a></li>
+          <li><a href="catalog.html">Плодове</a></li>
+          <li><a href="catalog.html">Мляко и кисело мляко</a></li>
+          <li><a href="catalog.html">Сирене и кашкавал</a></li>
+          <li><a href="catalog.html">Месо</a></li>
+          <li><a href="catalog.html">Яйца</a></li>
+          <li><a href="catalog.html">Хляб и брашно</a></li>
+          <li><a href="catalog.html">Мед и сладка</a></li>
+          <li><a href="catalog.html">Билки и гъби</a></li>
+          <li><a href="catalog.html">Седмични кошници</a></li>
+        </ul>
+        <a class="btn btn-green" href="catalog.html">Целият каталог <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </aside>
+      <div>
+        <div class="tabs-bar">
+          <div class="tabs" role="tablist" aria-label="Подбрани продукти"><button type="button" role="tab" id="ft0" aria-controls="fp0" aria-selected="true">Тази седмица</button><button type="button" role="tab" id="ft1" aria-controls="fp1" aria-selected="false">Най-поръчвани</button><button type="button" role="tab" id="ft2" aria-controls="fp2" aria-selected="false">Ново</button></div>
+          <div class="arrows">
+            <button class="arrow prev" type="button" data-scroll="-1" aria-label="Назад"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+            <button class="arrow next" type="button" data-scroll="1" aria-label="Напред"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+        <div class="track" id="fp0" role="tabpanel" aria-labelledby="ft0">
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-tomatoes.webp" alt="Розови домати на клонка" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Розови домати</a></h3>
+            <p class="price"><s>4,25 €</s> <b>3,40 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Градина Тракия · 1 кг</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card is-hot">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-sirene.webp" alt="Буца овче бяло сирене" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Овче бяло сирене</a></h3>
+            <p class="price"><s>9,90 €</s> <b>7,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Биоферма Родопа · 400 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-bread.webp" alt="Самун хляб с квас" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Хляб с квас</a></h3>
+            <p class="price"><s>6,10 €</s> <b>4,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стара мелница · 800 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-honey.webp" alt="Буркан мед от мащерка" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Мед от мащерка</a></h3>
+            <p class="price"><s>10,60 €</s> <b>8,50 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Пчелин Странджа · 450 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+        </div>
+        <div class="track" id="fp1" role="tabpanel" aria-labelledby="ft1" hidden>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-milk.webp" alt="Стъклена бутилка прясно мляко" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Прясно краве мляко</a></h3>
+            <p class="price"><s>2,40 €</s> <b>1,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Мандра Чифлика · 1 л</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-eggs.webp" alt="Яйца в картонена кора" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Яйца от свободни кокошки</a></h3>
+            <p class="price"><s>4,90 €</s> <b>3,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стопанство Балкан · 10 бр.</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-kashkaval.webp" alt="Пита кашкавал с отрязано парче" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Кашкавал от краве мляко</a></h3>
+            <p class="price"><s>10,50 €</s> <b>8,40 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Мандра Чифлика · 350 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-peppers.webp" alt="Червени чушки капия" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Червени чушки капия</a></h3>
+            <p class="price"><s>3,60 €</s> <b>2,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Градина Тракия · 1 кг</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+        </div>
+        <div class="track" id="fp2" role="tabpanel" aria-labelledby="ft2" hidden>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-jam.webp" alt="Бурканче сладко от дива малина" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Сладко от дива малина</a></h3>
+            <p class="price"><s>6,75 €</s> <b>5,40 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Пирин вкус · 320 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-yogurt.webp" alt="Бурканче кисело мляко от биволско мляко" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Биволско кисело мляко</a></h3>
+            <p class="price"><s>3,25 €</s> <b>2,60 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Биоферма Родопа · 400 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-potatoes.webp" alt="Картофи стар сорт от Самоковско" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Картофи стар сорт</a></h3>
+            <p class="price"><s>3,75 €</s> <b>3,00 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Рилски картофи · 2 кг</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-lukanka.webp" alt="Домашна луканка, нарязана на филийки" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Домашна луканка</a></h3>
+            <p class="price"><s>11,10 €</s> <b>8,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стопанство Балкан · 250 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap banners b">
+      <article class="banner banner-grill">
+        <img src="img/banner-grill.webp" alt="Месо на жар с пламъци" width="1536" height="1024" loading="lazy">
+        <span class="eyebrow red">Месо, луканка, яйца и сирене</span>
+        <h3>Месна кошница</h3>
+        <p class="hot"><i>ТОП</i> Малка 29,90 € · Голяма 49,90 €</p>
+        <a class="btn btn-orange btn-sm" href="catalog.html#baskets">Поръчай <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="banner banner-light">
+        <img src="img/banner-dairy.webp" alt="Сирене, кашкавал и мляко върху светла дървена маса" width="1536" height="1024" loading="lazy">
+        <span class="eyebrow red">От мандрата до вратата</span>
+        <h3>Млечна кошница за 19,90 €</h3>
+        <a class="btn btn-line btn-sm" href="catalog.html#baskets">Поръчай <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="trend" aria-labelledby="trend-h">
+    <div class="wrap trend-grid">
+      <div class="list-card" data-tabs>
+        <div class="tabs-bar"><div class="tabs" role="tablist" aria-label="Продукти"><button type="button" role="tab" id="lt0" aria-controls="lp0" aria-selected="false">Нови</button><button type="button" role="tab" id="lt1" aria-controls="lp1" aria-selected="true">Най-търсени</button><button type="button" role="tab" id="lt2" aria-controls="lp2" aria-selected="false">От мандрата</button></div></div>
+          <div class="items" id="lp0" role="tabpanel" aria-labelledby="lt0" hidden>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-jam.webp" alt="Бурканче сладко от дива малина" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Сладко от дива малина</a></h3>
+                <p class="price"><s>6,75 €</s> <b>5,40 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-potatoes.webp" alt="Картофи стар сорт от Самоковско" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Картофи стар сорт</a></h3>
+                <p class="price"><s>3,75 €</s> <b>3,00 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-yogurt.webp" alt="Бурканче кисело мляко от биволско мляко" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Биволско кисело мляко</a></h3>
+                <p class="price"><s>3,25 €</s> <b>2,60 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+          </div>
+          <div class="items" id="lp1" role="tabpanel" aria-labelledby="lt1">
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-tomatoes.webp" alt="Розови домати на клонка" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Розови домати</a></h3>
+                <p class="price"><s>4,25 €</s> <b>3,40 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item is-hot">
+              <a class="item-img" href="catalog.html"><img src="img/p-sirene.webp" alt="Буца овче бяло сирене" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Овче бяло сирене</a></h3>
+                <p class="price"><s>9,90 €</s> <b>7,90 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-honey.webp" alt="Буркан мед от мащерка" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Мед от мащерка</a></h3>
+                <p class="price"><s>10,60 €</s> <b>8,50 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+          </div>
+          <div class="items" id="lp2" role="tabpanel" aria-labelledby="lt2" hidden>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-milk.webp" alt="Стъклена бутилка прясно мляко" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Прясно краве мляко</a></h3>
+                <p class="price"><s>2,40 €</s> <b>1,90 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-kashkaval.webp" alt="Пита кашкавал с отрязано парче" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Кашкавал от краве мляко</a></h3>
+                <p class="price"><s>10,50 €</s> <b>8,40 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+            <article class="item">
+              <a class="item-img" href="catalog.html"><img src="img/p-yogurt.webp" alt="Бурканче кисело мляко от биволско мляко" width="400" height="400" loading="lazy"></a>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★☆</span>
+                <h3><a href="catalog.html">Биволско кисело мляко</a></h3>
+                <p class="price"><s>3,25 €</s> <b>2,60 €</b></p>
+                <button class="more" type="button" data-add>Добави <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </article>
+          </div>
+      </div>
+      <div class="trend-copy">
+        <h2 class="h2" id="trend-h">Над <em>200 членове в</em> един кооператив</h2>
+        <p>Един човек, един глас. Цените не отиват за маркетинг и посредници, а за развитие на стопанствата и за теб.</p>
+        <ul class="stats">
+          <li class="stat"><span class="stat-ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><b>200+</b><span>Обединени членове</span></li>
+          <li class="stat"><span class="stat-ic"><svg class="ico" aria-hidden="true"><use href="#i-barn"/></svg></span><b>10+</b><span>Доставчици</span></li>
+          <li class="stat"><span class="stat-ic"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span><b>5</b><span>Сектора</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="deals" aria-labelledby="deals-h">
+    <div class="deals-bg"><img src="img/deals-bg.webp" alt="" width="1536" height="1024" loading="lazy"></div>
+    <div class="wrap">
+      <h2 id="deals-h">Поръчай до <em>четвъртък</em></h2>
+      <p class="deals-sub">Фермерите приготвят точно поръчаното, без излишъци. Доставяме до вратата ти до 48 часа.</p>
+      <div class="count" data-count aria-label="Оставащо време до края на поръчките">
+        <div><b>02</b><span>Дни</span></div>
+        <div><b>17</b><span>Часа</span></div>
+        <div><b>38</b><span>Минути</span></div>
+        <div><b>45</b><span>Секунди</span></div>
+      </div>
+      <div class="deals-row" data-row>
+        <button class="arrow prev" type="button" data-scroll="-1" aria-label="Назад"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+        <button class="arrow next" type="button" data-scroll="1" aria-label="Напред"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+        <div class="track">
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-peppers.webp" alt="Червени чушки капия" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Червени чушки капия</a></h3>
+            <p class="price"><s>3,60 €</s> <b>2,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Градина Тракия · 1 кг</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card is-hot">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-kashkaval.webp" alt="Пита кашкавал с отрязано парче" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Кашкавал от краве мляко</a></h3>
+            <p class="price"><s>10,50 €</s> <b>8,40 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Мандра Чифлика · 350 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-eggs.webp" alt="Яйца в картонена кора" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Яйца от свободни кокошки</a></h3>
+            <p class="price"><s>4,90 €</s> <b>3,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стопанство Балкан · 10 бр.</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-lukanka.webp" alt="Домашна луканка, нарязана на филийки" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Домашна луканка</a></h3>
+            <p class="price"><s>11,10 €</s> <b>8,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стопанство Балкан · 250 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            <span class="ribbon">−20%</span>
+            <a class="card-img" href="catalog.html"><img src="img/p-milk.webp" alt="Стъклена бутилка прясно мляко" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Прясно краве мляко</a></h3>
+            <p class="price"><s>2,40 €</s> <b>1,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Мандра Чифлика · 1 л</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+          <article class="card">
+            
+            <a class="card-img" href="catalog.html"><img src="img/p-bread.webp" alt="Самун хляб с квас" width="400" height="400" loading="lazy"></a>
+            <div class="acts">
+              <button type="button" aria-label="Запази в любими"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+              <button type="button" aria-label="Сравни"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></button>
+              <button type="button" aria-label="Бърз преглед"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg></button>
+            </div>
+            <h3><a href="catalog.html">Хляб с квас</a></h3>
+            <p class="price"><s>6,10 €</s> <b>4,90 €</b></p>
+            <p class="rate"><span class="stars" aria-hidden="true">★★★★★</span> Стара мелница · 800 г</p>
+            <button class="btn btn-line" type="button" data-add>Добави</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="cooperative" aria-labelledby="why-h">
+    <div class="wrap why-grid">
+      <div class="why-art">
+        <div class="frame"></div>
+        <svg class="brush" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon fill="currentColor" points="1.3,52.0 1.4,52.7 1.8,49.2 4.4,46.0 3.3,46.5 5.8,38.6 6.3,43.7 5.6,36.6 7.8,41.0 10.1,34.3 8.5,38.2 10.9,43.1 11.4,35.4 11.4,40.7 10.8,32.7 14.8,28.4 12.7,29.9 13.4,25.9 16.9,27.2 15.1,26.9 17.7,24.4 17.4,23.7 16.9,21.7 17.7,16.2 20.9,18.9 20.7,14.9 22.1,16.1 22.3,12.0 24.4,13.4 24.8,8.4 70.0,10.3 69.4,12.4 72.4,12.7 69.9,14.6 74.8,12.0 73.3,15.4 77.2,13.9 76.3,14.3 79.6,17.7 80.9,18.2 82.0,20.3 79.7,20.5 84.4,20.9 84.2,21.3 86.8,23.7 89.6,23.1 89.2,24.7 84.9,25.8 91.6,26.4 94.7,28.0 94.0,26.7 92.3,29.2 96.4,27.5 95.3,28.9 98.8,29.6 94.5,33.1 96.5,32.0 95.1,39.7 95.7,35.6 90.7,43.9 90.7,39.3 90.1,51.3 88.2,42.9 84.0,50.9 82.4,46.5 82.6,59.9 77.8,50.2 76.0,56.3 74.4,53.8 73.5,63.5 70.7,57.5 67.8,65.5 67.4,61.1 66.3,74.4 64.9,64.7 62.4,74.7 61.1,68.4 56.8,81.2 57.8,72.0 56.3,83.8 52.5,75.6 50.6,80.5 49.7,79.3 45.5,83.8 44.2,82.9 42.2,90.1 39.8,86.5 37.8,91.9 36.3,90.2 35.5,94.3 34.0,93.5 33.9,88.8 30.8,87.4 28.3,86.0 27.5,83.3 29.5,84.9 24.3,81.0 23.0,77.7 21.0,75.9 18.5,74.8 17.8,75.2 13.6,70.2 14.6,72.1 13.7,67.1 11.3,66.8 6.0,65.0 8.1,65.0 10.2,62.0 4.9,58.5 2.5,56.3 1.6,56.9 0.8,55.1"/></svg>
+        <div class="face"><img src="img/farmer.webp" alt="Усмихнат стопанин с купа пресни зеленчуци" width="1024" height="1024" loading="lazy"></div>
+        <div class="years"><b>8+</b><span>години заедно</span></div>
+      </div>
+      <div class="why-copy">
+        <span class="eyebrow">Защо хората ни вярват</span>
+        <h2 class="h2" id="why-h">Кооперацията не е магазин</h2>
+        <p>Тя е общност от хора със съвместна собственост и равни права. Идваме на място и оглеждаме всичко: земята, стадото, реколтата.</p>
+        <div class="feats">
+          <article class="feat"><span class="feat-ic"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg></span><div><h3>100% БИО или преходно</h3><p>Храна от малки български ферми, отгледана без бързане.</p></div></article>
+          <article class="feat"><span class="feat-ic"><svg class="ico" aria-hidden="true"><use href="#i-glass"/></svg></span><div><h3>Лична инспекция</h3><p>Посещаваме всяка ферма, преди да влезе в каталога.</p></div></article>
+          <article class="feat"><span class="feat-ic"><svg class="ico" aria-hidden="true"><use href="#i-coin"/></svg></span><div><h3>Прозрачни цени</h3><p>Честна цена, договорена на ръка. Без скрити такси.</p></div></article>
+          <article class="feat"><span class="feat-ic"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></span><div><h3>Без посредници</h3><p>От стопанина до кухнята ти, с име на фермата върху продукта.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feedback" id="stories" aria-labelledby="fb-h">
+    <div class="wrap">
+      <span class="eyebrow">Гласове от кооперацията</span>
+      <h2 class="h2" id="fb-h">Какво казват хората</h2>
+      <p class="lead">Купувачи и кооператори от цялата страна. Всеки продукт идва с име на ферма и точка на картата.</p>
+      <div class="fb-grid">
+        <div class="map">
+          <svg viewBox="0 0 780 440" aria-hidden="true"><defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.6" fill="#fbd0a8"/></pattern></defs><path fill="url(#dots)" d="M40 40l40 30 40 28 80 14 100-10 100-16 80-26 80-16 80-4 80-10 50 40-35 60 10 60-25 60-20 22 35 28 10 46-65-10-60 14-50-30-50 26-50 54-70 10-70-14-60 24-70-10-60 6-45-16-15-60-30-40 10-50-30-50 40-40-25-50-20-36z"/></svg>
+          <button class="pin on" type="button" data-q="0" style="left:19%;top:57%;--c:#c0392b" aria-label="Мария, София">М<small>София</small></button>
+          <button class="pin" type="button" data-q="1" style="left:46%;top:70%;--c:#2f7d4f" aria-label="Георги, Пловдив">Г<small>Пловдив</small></button>
+          <button class="pin" type="button" data-q="2" style="left:90%;top:34%;--c:#3b6fb5" aria-label="Елена, Варна">Е<small>Варна</small></button>
+          <span class="pin sm" style="left:55%;top:36%;--c:#8a6d3b" aria-hidden="true">СМ<small>В. Търново</small></span>
+          <span class="pin sm" style="left:42%;top:89%;--c:#5b6470" aria-hidden="true">БР<small>Смолян</small></span>
+          <span class="pin sm" style="left:87%;top:70%;--c:#d98a1f" aria-hidden="true">ПС<small>М. Търново</small></span>
+        </div>
+        <div>
+        <blockquote class="quote">
+          <header><span class="av" aria-hidden="true">М</span><div><b>Мария, София</b><span class="stars" aria-hidden="true">★★★★★</span></div></header>
+          <p>„Знам от коя ферма е сиренето и кой го е правил. Това не може да се купи в магазина.“</p>
+        </blockquote>
+        <blockquote class="quote" hidden>
+          <header><span class="av" aria-hidden="true">Г</span><div><b>Георги, Пловдив</b><span class="stars" aria-hidden="true">★★★★★</span></div></header>
+          <p>„Поръчвам в сряда, в петък кошницата е пред вратата. Доматите миришат на домати.“</p>
+        </blockquote>
+        <blockquote class="quote" hidden>
+          <header><span class="av" aria-hidden="true">Е</span><div><b>Елена, Варна</b><span class="stars" aria-hidden="true">★★★★★</span></div></header>
+          <p>„Станах кооператор, защото искам тези стопанства да ги има и след двайсет години.“</p>
+        </blockquote>
+          <div class="fb-nav">
+            <button type="button" data-quote="-1" aria-label="Предишен отзив"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+            <button type="button" data-quote="1" aria-label="Следващ отзив"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="join-h">
+    <div class="wrap">
+      <div class="join-box">
+        <img src="img/banner-join.webp" alt="Светла дървена маса с шопска салата, домати и домашен хляб" width="1536" height="1024" loading="lazy">
+        <span class="eyebrow">Стани част</span>
+        <h2 id="join-h">Влез в кооперацията. Един човек, един глас.</h2>
+        <small>Дялова вноска 511 € · встъпителна вноска 153 € · годишен членски внос 61 €. Купувачите поръчват безплатно.</small>
+        <a class="btn btn-green btn-lg" href="#contact">Стани кооператор <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec posts" id="farmers" aria-labelledby="posts-h">
+    <div class="wrap">
+      <div class="posts-head">
+        <div>
+          <h2 class="h2" id="posts-h">Хората зад храната</h2>
+          <p>Малки стопанства, честна цена, договорена на ръка, и пазар, който поръчва преди реколтата.</p>
+        </div>
+        <a class="btn btn-dark btn-lg" href="catalog.html">Всички фермери <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="posts-grid">
+        <article class="post-big">
+          <img src="img/story-garden.webp" alt="Шопска салата с домати, краставици и сирене върху каменен плот" width="1536" height="1024" loading="lazy">
+          <div class="post-body">
+            <p class="meta"><span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg> Сезонни зеленчуци</span><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Тракийската низина</span></p>
+            <h3><a href="catalog.html">Зеленчукова градина Тракия: набрано сутринта, при теб до 48 часа</a></h3>
+            <p>Розови домати, краставици и чушки капия. С нас от 2022 година.</p>
+            <a class="explore" href="catalog.html">Виж продуктите <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <div class="post-side">
+          <article class="post">
+            <a class="post-thumb" href="catalog.html"><img src="img/p-sirene.webp" alt="Овче бяло сирене от Биоферма Родопа" width="400" height="400" loading="lazy"></a>
+            <div>
+              <p class="meta"><span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg> Месо и сирене</span><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Смолянско</span></p>
+              <h3><a href="catalog.html">Биоферма Родопа: малки стада на 1300 метра</a></h3>
+              <p>Овче бяло сирене и месо от Родопите. С нас от 2022.</p>
+              <a class="explore" href="catalog.html">Виж продуктите <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="post">
+            <a class="post-thumb" href="catalog.html"><img src="img/p-bread.webp" alt="Хляб с квас от Хлебарница Стара мелница" width="400" height="400" loading="lazy"></a>
+            <div>
+              <p class="meta"><span><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg> Хляб с квас</span><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Велико Търново</span></p>
+              <h3><a href="catalog.html">Хлебарница Стара мелница: стари сортове, бавен квас</a></h3>
+              <p>Хляб с квас и брашно от лимец. С нас от 2022.</p>
+              <a class="explore" href="catalog.html">Виж продуктите <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="foot-top" id="how" aria-label="Как работи">
+  <div class="wrap">
+    <a class="touch" href="tel:+359880000000">
+      <span class="touch-ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+      <span><small>Обади ни се</small><b>+359 88 000 0000</b></span>
+    </a>
+    <ul class="perks">
+      <li class="perk"><span class="perk-ic"><svg class="ico" aria-hidden="true"><use href="#i-basket"/></svg></span><div><b>Избери до четвъртък</b><span>Продукти или кошница</span></div></li>
+      <li class="perk"><span class="perk-ic"><svg class="ico" aria-hidden="true"><use href="#i-barn"/></svg></span><div><b>Фермерите приготвят</b><span>Без излишъци</span></div></li>
+      <li class="perk"><span class="perk-ic"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg></span><div><b>Доставка до 48 часа</b><span>С име на фермата</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap foot-main">
+    <div class="foot-about">
+      <a class="logo" href="index.html" aria-label="Благоденствие, начало">
+        <img src="../shared/photos/logo.png" alt="" width="590" height="423" loading="lazy">
+        <span>Благоденствие</span>
+      </a>
+      <p>Кооперация „Благоденствие“ свързва малките български стопани директно с кухните на хора, които ценят храна с произход. Отгледано в България.</p>
+      <form class="subscribe" action="#contact">
+        <input type="email" placeholder="Имейл адрес" aria-label="Имейл адрес">
+        <button type="submit">Запиши ме</button>
+      </form>
+    </div>
+    <div class="foot-col">
+      <h2>Кооперацията</h2>
+      <ul>
+        <li><a href="index.html#cooperative">За нас</a></li>
+        <li><a href="index.html#cooperative">Принципи</a></li>
+        <li><a href="index.html#farmers">Фермери</a></li>
+        <li><a href="index.html#stories">Истории</a></li>
+        <li><a href="index.html#join">Стани кооператор</a></li>
+        <li><a href="index.html#how">Как работи</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h2>Поръчай</h2>
+      <ul>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="catalog.html#baskets">Седмични кошници</a></li>
+        <li><a href="catalog.html">Зеленчуци и плодове</a></li>
+        <li><a href="catalog.html">Мляко и сирене</a></li>
+        <li><a href="catalog.html">Месо и яйца</a></li>
+        <li><a href="catalog.html">Хляб, мед и сладка</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h2>Контакти</h2>
+      <ul>
+        <li>Кооперация „Благоденствие“</li>
+        <li><a href="mailto:hello@coopblagodenstvie.com">hello@coopblagodenstvie.com</a></li>
+        <li><a href="tel:+359880000000">+359 88 000 0000</a></li>
+        <li>Понеделник – петък</li>
+        <li>9:00 – 18:00</li>
+        <li><a href="#contact">Вход за членове</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div class="wrap">
+      <p>© 2026 Кооперация „Благоденствие“. <u>Отгледано в България.</u></p>
+      <ul class="pay" aria-label="Плащане и доставка">
+        <li>Карта</li><li>Еконт</li><li>Спиди</li><li>До врата</li>
+      </ul>
+      <div class="legal"><a href="#contact">Условия</a><a href="#contact">Поверителност</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // tabs
+  document.querySelectorAll('[data-tabs]').forEach((box) => {
+    const tabs = box.querySelectorAll('[role=tab]');
+    tabs.forEach((t) => t.addEventListener('click', () => {
+      tabs.forEach((o) => {
+        o.setAttribute('aria-selected', o === t);
+        document.getElementById(o.getAttribute('aria-controls')).hidden = o !== t;
+      });
+    }));
+  });
+  // row arrows
+  document.querySelectorAll('[data-scroll]').forEach((b) => b.addEventListener('click', () => {
+    const scope = b.closest('[data-row]');
+    const track = scope.querySelector('.track:not([hidden])');
+    track.scrollBy({ left: Number(b.dataset.scroll) * (track.firstElementChild.offsetWidth + 24), behavior: still ? 'auto' : 'smooth' });
+  }));
+  // order deadline: next Thursday, end of day
+  const out = document.querySelectorAll('[data-count] b');
+  if (out.length) {
+    const tick = () => {
+      const now = new Date(), end = new Date(now);
+      end.setDate(now.getDate() + ((4 - now.getDay() + 7) % 7));
+      end.setHours(23, 59, 59, 0);
+      let s = Math.max(0, Math.floor((end - now) / 1000));
+      const v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+      out.forEach((el, i) => (el.textContent = String(v[i]).padStart(2, '0')));
+    };
+    tick(); setInterval(tick, 1000);
+  }
+  // voices
+  const quotes = [...document.querySelectorAll('.quote')], pins = [...document.querySelectorAll('.pin[data-q]')];
+  if (quotes.length) {
+    let cur = 0;
+    const show = (i) => {
+      cur = (i + quotes.length) % quotes.length;
+      quotes.forEach((q, n) => (q.hidden = n !== cur));
+      pins.forEach((p) => p.classList.toggle('on', Number(p.dataset.q) === cur));
+    };
+    document.querySelectorAll('[data-quote]').forEach((b) => b.addEventListener('click', () => show(cur + Number(b.dataset.quote))));
+    pins.forEach((p) => p.addEventListener('click', () => show(Number(p.dataset.q))));
+  }
+})();
+</script>
+<script src="../shared/site.js" defer></script>
+</body>
+</html>
