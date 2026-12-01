@@ -178,13 +178,16 @@
     const card = list.children[i];
     list.scrollTo({ left: card.offsetLeft - (list.clientWidth - card.clientWidth) / 2, behavior: 'smooth' });
   }));
-  list.addEventListener('scroll', () => {
+  const sync = () => {
     if (list.scrollWidth <= list.clientWidth + 4) return;
     const mid = list.scrollLeft + list.clientWidth / 2;
     let best = 0, gap = Infinity;
     [...list.children].forEach((c, i) => { const g = Math.abs(c.offsetLeft + c.clientWidth / 2 - mid); if (g < gap) { gap = g; best = i; } });
     mark(best);
-  }, { passive: true });
+  };
+  list.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
 })();
 </script>
 </body>

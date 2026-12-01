@@ -322,14 +322,13 @@ h2 { font-size: 44px; line-height: 1.22; }
   .hero__c { width: 270px; padding: 4px 0 40px var(--gut); }
   .btn { --h: 48px; --cy: 3px; font-size: 16px; }
   .btn__label { padding: 0 24px; }
-  .hero__qa { width: 292px; min-height: 0; bottom: 64px; padding: 20px 16px 20px 40px; border-radius: 56px 0 0 56px; }
+  .hero__qa { width: 310px; max-width: calc(100% - 28px); min-height: 0; bottom: 40px; padding: 22px 16px 22px 40px; border-radius: 56px 0 0 56px; }
   .hero__qa h2 { font-size: 16px; }
   .hero__qa h2 svg { width: 22px; height: 22px; }
-  .hero__qa p { font-size: 15px; line-height: 1.45; }
-  .hero__qa::after { width: 110px; height: 64px; }
-  .hero__qa::before { right: 110px; width: 40px; height: 40px; background: radial-gradient(circle at 0 100%, transparent 39.4px, #fff 40px); }
-  .hero__bowl { width: 120px; height: 110px; bottom: -36px; }
-  .hero--sub { min-height: 400px; }
+  .hero__qa p { font-size: 16px; line-height: 1.45; color: #3c3c3c; }
+  .hero__qa::after, .hero__qa::before, .hero__bowl { display: none; }
+  .hero--sub { min-height: 0; padding-bottom: 236px; }
+  .hero--sub .hero__bg { top: auto; bottom: 0; height: 262px; object-position: 50% 50%; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%); mask-image: linear-gradient(to bottom, transparent 0, #000 22%); }
   .services, .products, .testi { padding-top: 84px; }
   .services .head { margin-bottom: 32px; }
   .svc-grid { grid-template-columns: 1fr; gap: 34px; }
@@ -354,11 +353,14 @@ h2 { font-size: 44px; line-height: 1.22; }
   .catalog .pc-grid { grid-template-columns: 1fr; }
   .catalog .pc__tab h3, .pc__tab h3 { font-size: 18px; }
   .catalog .pc__pic { aspect-ratio: 405 / 290; }
-  .band { margin-top: 72px; min-height: 0; padding-bottom: 150px; }
-  .band__a { padding: 52px 28px 14px var(--gut); max-width: calc(100% - 12px); }
-  .band__b { padding: 4px 28px 14px var(--gut); max-width: calc(100% - 36px); }
+  .band { margin-top: 72px; min-height: 0; background: none; display: flex; flex-direction: column; overflow: visible; }
+  .band > img { position: static; order: 2; width: calc(100% - 2 * var(--gut)); height: auto; aspect-ratio: 4 / 3; margin: 0 var(--gut); border-radius: 0 36px 36px 36px; object-position: 78% 50%; }
+  .band .stp { width: 100%; max-width: none; border-radius: 0; }
+  .band .stp::before { display: none; }
+  .band__a { padding: 0 var(--gut) 14px; }
+  .band__b { padding: 0 var(--gut) 14px; }
   .band__b p { font-size: 16px; }
-  .band__c { width: 262px; padding: 6px 0 40px var(--gut); }
+  .band__c { padding: 6px var(--gut) 30px; }
   .tslider { grid-template-columns: 1fr 1fr; column-gap: 0; margin-top: 40px; row-gap: 26px; }
   .tfaces { grid-column: 1 / 3; grid-row: 1; justify-content: center; }
   .tface.is-big { width: 150px; height: 150px; margin: 0; }
@@ -382,9 +384,10 @@ h2 { font-size: 44px; line-height: 1.22; }
   .faq details[open] summary { padding-top: 24px; }
   .faq details p { padding: 0 18px; font-size: 16px; }
   .subscribe { padding-top: 72px; }
-  .subform { height: 64px; padding: 0 8px 0 20px; }
+  .subform { height: 64px; padding: 0 8px 0 18px; }
   .subform input { font-size: 16px; }
-  .subform .btn__label { padding: 0 16px; }
+  .subform .btn__label { padding: 0 14px; }
+  .subform .btn { font-size: 15px; }
   .foot { margin-top: 52px; padding-bottom: 36px; }
   .foot__pills { gap: 10px; }
   .foot__pills .pill { height: 44px; padding: 0 20px; }

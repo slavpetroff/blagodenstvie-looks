@@ -243,18 +243,20 @@ button, input { font: inherit; color: inherit; }
   .brand { font-size: 23px; gap: 8px; }
   .brand img { width: 40px; height: 29px; }
   .lede, .hero__copy p, .approach__copy p, .voices__head p, .join__lead p, .shop__title p { font-size: 17px; }
-  .hero { height: 740px; }
-  .hero__art { object-position: 62% top; }
-  .hero__copy { top: 100px; }
+  .hero { height: auto; min-height: 0; padding-top: 104px; display: flex; flex-direction: column; }
+  .hero__art { position: relative; inset: auto; order: 2; height: auto; aspect-ratio: 4 / 3; margin-top: -8px; object-position: 30% top; }
+  .hero__copy { position: relative; top: auto; order: 1; color: var(--ink); padding-inline: var(--gutter); }
+  .hero__copy h1, .hero__copy p { text-shadow: none; }
+  .hero__copy p { font-weight: 400; }
   .hero__copy h1 br { display: none; }
   .hero__copy h1 { text-wrap: balance; }
   .hero__copy p { margin-top: 18px; }
   .hero__copy .btn { margin-top: 26px; }
-  .hero::after { background: linear-gradient(180deg, rgba(13, 58, 80, .1) 0, rgba(13, 58, 80, .72) 16%, rgba(13, 58, 80, .72) 58%, rgba(13, 58, 80, 0) 74%); }
-  .approach { min-height: 660px; }
-  .approach__art { object-position: 64% bottom; }
-  .approach::after { background: linear-gradient(180deg, rgba(27, 66, 88, 0) 12%, rgba(27, 66, 88, .86) 34%, rgba(27, 66, 88, .86) 86%, rgba(27, 66, 88, .5) 100%); }
-  .approach__copy { padding-bottom: 96px; }
+  .hero::after { display: none; }
+  .approach { min-height: 0; display: block; background: #204a60; }
+  .approach__art { position: relative; inset: auto; height: auto; aspect-ratio: 4 / 3; object-position: center 62%; }
+  .approach::after { display: none; }
+  .approach__copy { padding-top: 44px; padding-bottom: 64px; }
   .stats { gap: 16px 30px; }
   .stats b { font-size: 28px; }
   .solution { padding-top: 68px; }
@@ -268,22 +270,23 @@ button, input { font: inherit; color: inherit; }
   .features { margin-top: 34px; }
   .solution__right .btn { margin-top: 36px; }
   .voices { padding: 76px 0 84px; }
-  .voices__list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84vw, 380px); gap: 16px; margin: 36px calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter) 6px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .voices__list { scroll-padding-inline: var(--gutter); grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(84vw, 380px); gap: 16px; margin: 36px calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter) 6px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .voices__list::-webkit-scrollbar { display: none; }
-  .voice { scroll-snap-align: center; padding: 26px 26px 26px; }
+  .voice { scroll-snap-align: start; scroll-snap-stop: always; padding: 26px 26px 26px; }
   .leaf--tr, .leaf--bl { display: none; }
   .leaf--tl { width: 84px; left: -30px; top: -34px; }
   .leaf--br { width: 84px; bottom: -46px; }
-  .join { min-height: 0; padding-bottom: 270px; }
-  .join__art { object-position: 42% bottom; }
-  .join::after { background: linear-gradient(180deg, rgba(0, 54, 74, .82) 0, rgba(0, 54, 74, .76) 56%, rgba(0, 54, 74, 0) 82%); }
+  .join { min-height: 0; display: flex; flex-direction: column; background: #0a6380; }
+  .join__art { position: relative; inset: auto; order: 2; height: auto; aspect-ratio: 3 / 2; object-position: center 88%; margin-top: 36px; }
+  .join::after { display: none; }
+  .join__lead p, .join__note { text-shadow: none; }
   .join__in, .footer__in, .page-head__in { flex-direction: column; align-items: flex-start; gap: 0; }
   .join__in { padding-top: 68px; }
   .join__form { margin-top: 36px; width: 100%; max-width: 480px; }
   .join__form h3 { font-size: 30px; }
   .footer { padding-top: 60px; }
   .footer__contact { padding-top: 40px; width: 100%; }
-  .footer__mail { font-size: 21px; }
+  .footer__mail { font-size: clamp(17px, 5.1vw, 21px); word-break: normal; overflow-wrap: anywhere; }
   .page-head { padding: 124px 0 110px; }
   .page-head__stats { margin-top: 30px; gap: 26px; flex-wrap: wrap; }
   .page-head__stats b { font-size: 28px; }
@@ -312,7 +315,7 @@ button, input { font: inherit; color: inherit; }
   .feature p { margin-top: 6px; }
   .hero__copy h1 { font-size: clamp(27px, 7.8vw, 32px); }
   .h-display { overflow-wrap: anywhere; }
-  .hero { height: 780px; }
+  .hero__art { aspect-ratio: 1 / 1; }
   .card { padding: 12px 12px 16px; }
   .card h3 { font-size: 17px; }
   .card__unit { font-size: 15px; }

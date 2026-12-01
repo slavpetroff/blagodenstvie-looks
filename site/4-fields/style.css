@@ -582,7 +582,12 @@ h2 { font-size: clamp(31px, 3.5vw, 50px); line-height: 1.16; }
   .post--row .media { aspect-ratio: 16 / 11; min-height: 0; }
   .years button { font-size: 19px; height: 36px; padding: 0 12px; }
   .years { gap: 6px; padding: 8px; margin: 26px 0 34px; }
-  .card p.story__text { min-height: 216px; }
+  .card p.story__text { min-height: 0; }
+  .years { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; padding: 6px; width: 100%; }
+  .years button { padding: 0; font-size: 15.5px; height: 38px; }
+  .eyebrow { font-size: 14px; letter-spacing: .02em; white-space: nowrap; }
+  .eyebrow::after { display: none; }
+  .info { gap: 22px; }
   .info li { gap: 14px; }
   .info .round { width: 48px; height: 48px; }
   .info .round svg { width: 24px; height: 24px; }
@@ -608,10 +613,12 @@ h2 { font-size: clamp(31px, 3.5vw, 50px); line-height: 1.16; }
   .footer__logo span { font-size: 28px; }
   .footer__bar { font-size: 15.5px; padding-bottom: 60px; }
   .products { gap: 16px; }
-  .fees li { grid-template-columns: 96px 1fr; }
+  .fees li { grid-template-columns: 1fr; gap: 4px; }
   .btn { font-size: 16px; }
 }
 @media (max-width: 400px) {
+  .footer__logo span { font-size: 24px; }
+  .footer__logo img { height: 50px; }
   .brand-tab img { height: 26px; }
   .brand-tab span { font-size: 14px; }
   .eyebrow::before, .eyebrow::after { width: 44px; }
