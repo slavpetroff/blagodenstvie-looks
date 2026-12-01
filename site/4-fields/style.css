@@ -142,7 +142,8 @@ h1, h2, h3 { font-family: var(--head); font-weight: 650; letter-spacing: -0.04em
 .nav.is-open { opacity: 1; visibility: visible; transform: none; }
 .nav a { display: block; padding: 11px 16px; border-radius: 12px; color: var(--ink); font-weight: 500; font-size: 17px; }
 .nav a:hover, .nav a[aria-current] { background: var(--band); }
-.nav .btn { display: flex; justify-content: space-between; margin-top: 8px; padding-left: 20px; }
+.nav .btn { display: flex; justify-content: space-between; margin-top: 8px; padding: 0 0 0 20px; border-radius: 27px; }
+.nav .btn--dark { color: var(--white); }
 .nav .btn:hover { background: var(--yellow); }
 .nav .btn--dark:hover { background: var(--green); }
 
@@ -159,7 +160,7 @@ h1, h2, h3 { font-family: var(--head); font-weight: 650; letter-spacing: -0.04em
 }
 .hero__row p strong { font-weight: 500; color: var(--white); }
 .hero__art { width: 470px; max-width: none; aspect-ratio: 470 / 380; margin: -6px -50px 0 0; justify-self: end; }
-.hero__art img { width: 100%; height: 100%; object-fit: contain; }
+.hero__art img { width: 100%; height: 100%; object-fit: contain; transform: scale(1.22); filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .35)); }
 
 .hero__stage { position: relative; z-index: 2; display: grid; grid-template-columns: 60px minmax(0, 1fr) 60px; gap: var(--gap); margin-top: 30px; }
 .hero__photo { border-radius: var(--r); overflow: hidden; aspect-ratio: 990 / 456; }
@@ -233,11 +234,9 @@ h2 { font-size: clamp(30px, 3.06vw, 44px); line-height: 1.19; }
 .face {
   width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; flex: none;
   background: var(--green); color: var(--white); font: 600 14px/1 var(--body); letter-spacing: 0;
-  box-shadow: 0 0 0 2px #cadcce;
+  box-shadow: 0 0 0 2px #cadcce; object-fit: cover; object-position: 50% 30%;
 }
-.proof__faces .face + .face { margin-left: -8px; }
-.proof__faces .face:nth-child(2) { background: #2f6a47; }
-.proof__faces .face:nth-child(3) { background: #8a6a1a; }
+.proof__faces .face + .face { margin-left: -18px; }
 .proof__faces .face:last-child { background: var(--white); color: var(--ink); font-weight: 700; }
 .proof__num { padding-left: 16px; border-left: 1px solid #a9bcae; }
 .proof__num strong { display: block; font: 700 24px/1.2 var(--head); letter-spacing: -0.04em; color: #1b6b33; }
@@ -395,7 +394,9 @@ h2 { font-size: clamp(30px, 3.06vw, 44px); line-height: 1.19; }
 .products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
 .product { background: var(--white); border-radius: var(--r); padding: 12px 12px 20px; display: flex; flex-direction: column; }
 .product[hidden] { display: none; }
-.product .media { aspect-ratio: 1 / 1; border-radius: 14px; }
+.product .media { aspect-ratio: 1 / 1; border-radius: 14px; background: #e6ede6; }
+.product .media img { object-fit: contain; padding: 9%; filter: drop-shadow(0 12px 14px rgba(3, 49, 23, .22)); transition: transform .3s ease; }
+.product:hover .media img { transform: scale(1.05); }
 .product__tag { position: absolute; left: 10px; top: 10px; z-index: 1; height: 30px; padding: 0 12px; border-radius: 15px; background: var(--yellow); color: var(--ink); font: 500 13px/30px var(--body); }
 .product h3 { font-size: 19px; line-height: 1.25; margin: 18px 8px 6px; }
 .product__farm { font-size: 14.5px; line-height: 21px; margin: 0 8px; flex: 1; }
@@ -407,6 +408,9 @@ h2 { font-size: clamp(30px, 3.06vw, 44px); line-height: 1.19; }
 .add:hover { background: var(--yellow); color: var(--ink); transform: rotate(90deg); }
 .empty { padding: 30px; border-radius: var(--r); background: var(--white); font-size: 17px; }
 .empty[hidden] { display: none; }
+.basket__art { width: 150px; aspect-ratio: 1 / 1; margin: -6px 0 -8px -8px; }
+.basket__art img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 12px 14px rgba(0, 0, 0, .25)); }
+.basket h3 { margin-top: 14px; }
 .basket .price { margin: 20px 0 0; font-size: 30px; }
 .card--dark .price, .card--dark .price small { color: var(--white); }
 .card--yellow .price small { color: var(--ink); }
