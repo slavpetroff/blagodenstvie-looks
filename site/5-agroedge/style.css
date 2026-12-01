@@ -8,7 +8,7 @@
   --ink: #000;
   --text: #4f5050;
   --muted: #777;
-  --gut: max(80px, calc((100vw - 1280px) / 2));
+  --gut: 80px;
   --r-step: 100px;
   --r-cut: 48px;
   --font: "Unbounded", "Montserrat", system-ui, sans-serif;
