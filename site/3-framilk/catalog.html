@@ -40,7 +40,7 @@
 <main id="main">
 
   <section class="banner">
-    <img class="strip__bg" src="img/hero-land.webp" alt="" width="1536" height="1024">
+    <img class="strip__bg" src="../shared/photos/gen/land-vegetable-rows.webp" alt="" width="1536" height="1024">
     <div class="container">
       <h1>Каталог</h1>
       <p class="crumbs"><a href="index.html">Начало</a><span>/</span><span>Каталог</span></p>
@@ -49,7 +49,7 @@
   </section>
 
   <section class="cat" id="products">
-    <img class="deco shop__splash" src="img/splash.webp" alt="" width="1024" height="1024" loading="lazy">
+    <img class="deco shop__splash" src="../shared/photos/gen/cut-splash.webp" alt="" width="1024" height="1024" loading="lazy">
     <div class="container">
       <div class="section-head center">
         <p class="eyebrow">Тази седмица</p>
@@ -59,17 +59,17 @@
         <div class="pills" role="group" aria-label="Категории">
           <button type="button" data-filter="all" aria-pressed="true">Всички</button>
           <button type="button" data-filter="dairy" aria-pressed="false">Мляко и сирене</button>
-          <button type="button" data-filter="meat" aria-pressed="false">Месо</button>
+          <button type="button" data-filter="meat" aria-pressed="false">Месо и яйца</button>
           <button type="button" data-filter="veg" aria-pressed="false">Зеленчуци</button>
-          <button type="button" data-filter="bread" aria-pressed="false">Хляб</button>
-          <button type="button" data-filter="honey" aria-pressed="false">Мед</button>
+          <button type="button" data-filter="bread" aria-pressed="false">Хляб и брашно</button>
+          <button type="button" data-filter="pantry" aria-pressed="false">Мед, сладка, гъби</button>
         </div>
-        <p class="cat__count"><span data-shown>8</span> продукта · поръчки до четвъртък</p>
+        <p class="cat__count"><span data-shown>16</span> продукта · поръчки до четвъртък</p>
       </div>
       <div class="grid-4">
         <article class="prod" data-cat="dairy">
           <div class="prod__box">
-            <img src="img/prod-1.webp" alt="Буца овче бяло сирене" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-sirene.webp" alt="Овче бяло сирене на дървена дъска" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Овче бяло сирене“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Овче бяло сирене</h3>
@@ -78,7 +78,7 @@
         </article>
         <article class="prod" data-cat="dairy">
           <div class="prod__box">
-            <img src="img/prod-2.webp" alt="Стъклена бутилка прясно краве мляко" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-mlyako.webp" alt="Бутилка и чаша прясно краве мляко" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Прясно краве мляко“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Прясно краве мляко</h3>
@@ -87,7 +87,7 @@
         </article>
         <article class="prod" data-cat="dairy">
           <div class="prod__box">
-            <img src="img/prod-3.webp" alt="Пита кашкавал с отрязано парче" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-kashkaval.webp" alt="Пита кашкавал с отрязано парче" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Кашкавал от краве мляко“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Кашкавал от краве мляко</h3>
@@ -96,7 +96,7 @@
         </article>
         <article class="prod" data-cat="dairy">
           <div class="prod__box">
-            <img src="img/prod-4.webp" alt="Буркан кисело мляко от биволско мляко" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-kiselo-mlyako.webp" alt="Глинено гърне с кисело мляко от биволско мляко" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Биволско кисело мляко“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Биволско кисело мляко</h3>
@@ -105,47 +105,119 @@
         </article>
         <article class="prod" data-cat="meat">
           <div class="prod__box">
-            <img src="img/prod-5.webp" alt="Домашна луканка, нарязана на филийки" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-teleshko.webp" alt="Телешко за готвене, нарязано на кубчета" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Телешко за готвене“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Телешко за готвене</h3>
+          <p class="prod__meta">Биоферма Родопа · 500 г</p>
+          <p class="prod__price">9,80 €</p>
+        </article>
+        <article class="prod" data-cat="meat">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-lukanka.webp" alt="Домашна луканка, нарязана на филийки" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Домашна луканка“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Домашна луканка</h3>
           <p class="prod__meta">Стопанство Балкан · 250 г</p>
           <p class="prod__price">8,90 €</p>
         </article>
+        <article class="prod" data-cat="meat">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-yaytsa.webp" alt="Кошничка с яйца от свободни кокошки" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Яйца от свободни кокошки“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Яйца от свободни кокошки</h3>
+          <p class="prod__meta">Стопанство Балкан · 10 бр.</p>
+          <p class="prod__price">3,90 €</p>
+        </article>
         <article class="prod" data-cat="veg">
           <div class="prod__box">
-            <img src="img/prod-6.webp" alt="Розови домати от Тракия" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-domati.webp" alt="Розови домати от Тракия" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Розови домати“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Розови домати</h3>
           <p class="prod__meta">Градина Тракия · 1 кг</p>
           <p class="prod__price">3,40 €</p>
         </article>
+        <article class="prod" data-cat="veg">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-krastavitsi.webp" alt="Пресни краставици" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Краставици“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Краставици</h3>
+          <p class="prod__meta">Градина Тракия · 1 кг</p>
+          <p class="prod__price">2,20 €</p>
+        </article>
+        <article class="prod" data-cat="veg">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-chushki.webp" alt="Червени чушки капия" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Червени чушки капия“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Червени чушки капия</h3>
+          <p class="prod__meta">Градина Тракия · 1 кг</p>
+          <p class="prod__price">2,90 €</p>
+        </article>
+        <article class="prod" data-cat="veg">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-kartofi.webp" alt="Картофи стар сорт в чувалче" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Картофи стар сорт“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Картофи стар сорт</h3>
+          <p class="prod__meta">Рилски картофи · 2 кг</p>
+          <p class="prod__price">3,00 €</p>
+        </article>
         <article class="prod" data-cat="bread">
           <div class="prod__box">
-            <img src="img/prod-7.webp" alt="Самун хляб с квас" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-hlyab.webp" alt="Самун хляб с квас и две филии" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Хляб с квас“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Хляб с квас</h3>
           <p class="prod__meta">Стара мелница · 800 г</p>
           <p class="prod__price">4,90 €</p>
         </article>
-        <article class="prod" data-cat="honey">
+        <article class="prod" data-cat="bread">
           <div class="prod__box">
-            <img src="img/prod-8.webp" alt="Буркан мед от мащерка" width="1024" height="1024" loading="lazy">
+            <img src="../shared/photos/gen/p-brashno.webp" alt="Хартиена торба с брашно от лимец" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Брашно от лимец“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Брашно от лимец</h3>
+          <p class="prod__meta">Стара мелница · 1 кг</p>
+          <p class="prod__price">3,80 €</p>
+        </article>
+        <article class="prod" data-cat="pantry">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-med.webp" alt="Буркан мед от мащерка" width="1024" height="1024" loading="lazy">
             <button class="prod__add" type="button" data-add aria-label="Добави „Мед от мащерка“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
           </div>
           <h3>Мед от мащерка</h3>
           <p class="prod__meta">Пчелин Странджа · 450 г</p>
           <p class="prod__price">8,50 €</p>
         </article>
+        <article class="prod" data-cat="pantry">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-sladko.webp" alt="Буркан сладко от дива малина" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Сладко от дива малина“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Сладко от дива малина</h3>
+          <p class="prod__meta">Пирин вкус · 320 г</p>
+          <p class="prod__price">5,40 €</p>
+        </article>
+        <article class="prod" data-cat="pantry">
+          <div class="prod__box">
+            <img src="../shared/photos/gen/p-manatarki.webp" alt="Купа сушени манатарки" width="1024" height="1024" loading="lazy">
+            <button class="prod__add" type="button" data-add aria-label="Добави „Сушени манатарки“ в кошницата"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 9h14l-1 11H6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10V7.5a3 3 0 0 1 6 0V10"/></svg></button>
+          </div>
+          <h3>Сушени манатарки</h3>
+          <p class="prod__meta">Рилски билки · 50 г</p>
+          <p class="prod__price">6,50 €</p>
+        </article>
       </div>
     </div>
   </section>
 
   <section class="cat-baskets baskets" id="baskets">
-    <img class="deco baskets__splash" src="img/splash.webp" alt="" width="1024" height="1024" loading="lazy">
-    <img class="deco baskets__sketch" src="img/sketch.webp" alt="" width="1536" height="1024" loading="lazy">
+    <img class="deco baskets__splash" src="../shared/photos/gen/cut-splash.webp" alt="" width="1024" height="1024" loading="lazy">
+    <span class="deco ink baskets__sketch" aria-hidden="true"></span>
     <div class="container">
       <div class="section-head center">
         <p class="eyebrow">Седмични кошници</p>
@@ -153,15 +225,15 @@
       </div>
       <div class="grid-3">
         <a class="pcard" href="catalog.html#baskets">
-          <img src="img/basket-1.webp" alt="Стопанка държи кана с прясно мляко пред обора" width="1024" height="1536" loading="lazy">
+          <img src="../shared/photos/gen/table-light.webp" alt="Мляко, сирене и кисело мляко върху светла дървена маса" width="1536" height="1024" style="object-position:85% 50%" loading="lazy">
           <div class="pcard__cap"><div><h3>Млечна кошница</h3><p>Мляко, кисело мляко, сирене, кашкавал</p></div><span class="pcard__price">19,90 €</span></div>
         </a>
         <a class="pcard" href="catalog.html#baskets">
-          <img src="img/basket-2.webp" alt="Сезонни зеленчуци в плетена кошница" width="1024" height="1536" loading="lazy">
+          <img src="../shared/photos/gen/hands-harvest.webp" alt="Ръце берат розов домат над кошница" width="1536" height="1024" style="object-position:45% 50%" loading="lazy">
           <div class="pcard__cap"><div><h3>Зеленчукова кошница</h3><p>Сезонни зеленчуци от Тракия, за 2-4 души</p></div><span class="pcard__price">от 14,90 €</span></div>
         </a>
         <a class="pcard" href="catalog.html#baskets">
-          <img src="img/basket-3.webp" alt="Дъска с луканка, месо, яйца и сирене" width="1024" height="1536" loading="lazy">
+          <img src="../shared/photos/gen/table-dark.webp" alt="Луканка, сирене, яйца и хляб върху тъмна плоча" width="1536" height="1024" style="object-position:62% 60%" loading="lazy">
           <div class="pcard__cap"><div><h3>Месна кошница</h3><p>Месо, луканка, яйца и сирене</p></div><span class="pcard__price">от 29,90 €</span></div>
         </a>
       </div>

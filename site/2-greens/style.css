@@ -111,11 +111,11 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
   font-weight: 900; font-size: 13.8rem; line-height: 0.83; letter-spacing: -0.035em;
 }
 .hero h1 span { display: block; white-space: nowrap; }
-.hero h1 i { display: inline-block; width: .42em; }
-.hero-art { position: absolute; z-index: 2; left: 50%; top: 29.8rem; width: 47rem; height: 47rem; transform: translateX(-50%); }
+.hero h1 i { display: inline-block; width: 1.05em; }
+.hero-art { position: absolute; z-index: 2; left: calc(50% + 3rem); top: 29.8rem; width: 47rem; height: 47rem; transform: translateX(-50%); }
 .hero-disc { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: linear-gradient(180deg, #b7ba6c 0%, #9a9b4f 52%, #7e7b3c 100%); }
-.hero-fig { position: absolute; left: -22%; bottom: 0; width: 128%; max-width: none; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%; }
-.hero-fig--top { clip-path: inset(0 0 39.06% 0); pointer-events: none; }
+.hero-fig { position: absolute; left: 7%; bottom: 0; width: 112%; max-width: none; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%; }
+.hero-fig--top { clip-path: polygon(0 0, 100% 0, 100% 55.4%, 14.5% 55.4%, 14.5% 94%, 0 94%); pointer-events: none; }
 .hero-cta { position: absolute; left: 50%; bottom: 4.4rem; transform: translateX(-50%); z-index: 3; }
 .hero-cta:hover { transform: translate(-50%, 0.2rem); }
 .hero-cta:active { transform: translate(-50%, 0.4rem); }
@@ -195,10 +195,10 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
 /* ---------- join ---------- */
 
 .join { height: 66.3rem; padding: 7.2rem 0 0 6.3rem; overflow: hidden; }
-.join .h2 { position: relative; z-index: 1; margin-top: 2.6rem; width: 75rem; font-size: 6rem; line-height: 1.035; letter-spacing: -0.04em; }
+.join .h2 { position: relative; z-index: 1; margin-top: 2.6rem; width: 73rem; font-size: 6rem; line-height: 1.035; letter-spacing: -0.04em; }
 .join .btn { margin-top: 5.2rem; }
 .join-note { margin-top: 3rem; width: 44rem; font-size: 1.6rem; line-height: 1.62; }
-.join-img { position: absolute; right: 2.4rem; bottom: 2.2rem; width: 57rem; aspect-ratio: 1; object-fit: cover; }
+.join-img { position: absolute; right: 2.4rem; bottom: 2.2rem; width: 53rem; aspect-ratio: 1; object-fit: cover; }
 
 /* ---------- footer ---------- */
 
@@ -214,7 +214,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
 .footer-cols ul { list-style: none; margin: 2.6rem 0 0; padding: 0; }
 .footer-cols li { font-size: 1.65rem; line-height: 5.1rem; white-space: nowrap; }
 .footer-cols a:hover { text-decoration: underline; text-underline-offset: .4rem; }
-.footer-plants { position: absolute; left: 0; bottom: 0; width: 100%; aspect-ratio: 1440 / 290; object-fit: cover; object-position: 50% 100%; pointer-events: none; }
+.footer-plants { position: absolute; left: 0; bottom: 0; width: 100%; height: 24rem; background: url(img/footer-plants.webp) repeat-x 50% 100% / 96rem auto; pointer-events: none; }
 
 /* ---------- catalog ---------- */
 
@@ -234,7 +234,6 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
 .chip[aria-pressed="true"] { background: var(--yellow); border-color: var(--yellow); box-shadow: 0 0.4rem 0 var(--ink); font-family: var(--serif); font-weight: 800; font-size: 1.85rem; }
 
 .shop { padding: 7.2rem 8rem 11rem; position: relative; }
-.shop-empty { margin-top: 4rem; font-family: var(--serif); font-weight: 600; font-size: 3.6rem; letter-spacing: -0.03em; color: var(--ink); text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4rem; }
 .card {
   display: flex; flex-direction: column; padding: 2.2rem 2.2rem 2.4rem;
@@ -242,7 +241,8 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
 }
 .card[hidden] { display: none; }
 .card .disc { width: 100%; }
-.card .disc img { object-position: 50% 50%; transition: transform .35s ease; }
+.disc--inset img { width: 80%; height: 80%; margin: 10%; object-fit: contain; object-position: 50% 50%; }
+.card .disc img { transition: transform .35s ease; }
 .card:hover .disc img { transform: scale(1.05) rotate(-2deg); }
 .card-cat { margin-top: 2.2rem; font-size: 1.4rem; font-weight: 600; color: var(--ink); }
 .card h3 { margin-top: .6rem; font-size: 3rem; line-height: 1.06; letter-spacing: -0.03em; min-height: 6.4rem; }
@@ -289,6 +289,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
 
   .hero { height: auto; padding: 3.4rem 1.6rem 5.6rem; display: flex; flex-direction: column; align-items: center; }
   .hero h1 { padding-top: 0; font-size: min(11vw, 9.6rem); line-height: .86; }
+  .hero h1 i { width: .5em; }
   .hero-art { position: relative; left: auto; top: auto; transform: none; width: min(72vw, 40rem); height: min(72vw, 40rem); margin-top: min(11vw, 7rem); }
   .hero-cta { bottom: 2.4rem; }
   .hero-note { position: static; width: auto; max-width: 42rem; margin-top: 3.6rem; text-align: center; }
@@ -304,7 +305,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
   .why-head .h2 img { width: 5rem; margin-bottom: .4rem; }
   .why-lede { margin-top: 3rem; max-width: 52rem; }
   .why .deco { display: none; }
-  .why .cloud--1 { display: block; left: auto !important; right: 1.6rem; top: 2.4rem !important; width: 9rem !important; }
+  .why .cloud--1 { display: block; left: auto !important; right: 1.6rem; top: 3.6rem !important; width: 9rem !important; }
   .feat-text { margin-top: 7rem; }
   .feat-text p { width: auto !important; max-width: 52rem; margin-top: 1.8rem; }
   .feat-img { width: 100%; max-width: 60rem; margin: 2.4rem auto 0; }
@@ -339,7 +340,7 @@ h1, h2, h3 { margin: 0; font-family: var(--serif); color: var(--ink); font-weigh
   .footer address { margin-top: 3.6rem; }
   .footer-cols { position: static; margin-top: 5rem; grid-template-columns: 1fr 1fr; gap: 3.6rem 2rem; }
   .footer-cols li { line-height: 4.2rem; }
-  .footer-plants { position: static; margin-top: 4rem; width: calc(100% + 4rem); max-width: none; margin-left: -2rem; }
+  .footer-plants { position: static; margin-top: 4rem; height: 15rem; background-size: 60rem auto; }
 
   .cat-hero { padding: 4rem 2rem 4.6rem; }
   .cat-hero h1 { font-size: min(12.4vw, 9rem); line-height: .9; }
