@@ -39,7 +39,7 @@ button, input { font: inherit; color: inherit; }
 .skip { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--yellow); color: var(--ink); padding: 10px 16px; border-radius: 999px; }
 .skip:focus { left: 8px; }
 
-.wrap { width: 100%; max-width: 1441px; margin-inline: auto; padding-inline: var(--gutter); }
+.wrap { width: 100%; max-width: 1920px; margin-inline: auto; padding-inline: var(--gutter); }
 
 .h-display {
   font-family: var(--display);

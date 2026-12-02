@@ -25,7 +25,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
-  font-size: calc(min(100vw, 2560px) / 144);
+  font-size: min(100vw / 144, 10px + (100vw - 1440px) * 0.004, 14.5px);
   -webkit-text-size-adjust: 100%;
   font-synthesis-weight: none;
   scroll-behavior: smooth;

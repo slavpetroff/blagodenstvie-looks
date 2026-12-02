@@ -692,3 +692,6 @@ button { cursor: pointer; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .track { scroll-behavior: auto; }
 }
+
+/* wide screens: the layout stretches */
+@media (min-width: 1441px) { .wrap { width: min(1800px, 100% - 120px); } }

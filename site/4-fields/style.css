@@ -45,7 +45,7 @@ h1, h2, h3 { font-family: var(--head); font-weight: 650; letter-spacing: -0.04em
 
 /* ---------- frames ---------- */
 .frame {
-  width: min(1360px, calc(100% - 2 * var(--edge)));
+  width: min(1840px, calc(100% - 2 * var(--edge)));
   margin-inline: auto;
   padding-inline: var(--pad);
   border-radius: var(--r-frame);
